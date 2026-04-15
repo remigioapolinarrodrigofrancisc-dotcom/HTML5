@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Web App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="5.jpg" alt="Logo HTML5">
+            <div>
+                <h1>HTML5</h1>
+                <p>Base del desarrollo web moderno</p>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#que-es">¿Qué es?</a>
+            <a href="#estructura">Estructura</a>
+            <a href="#etiquetas">Etiquetas</a>
+            <a href="#semantica">Semántica</a>
+            <a href="#formularios">Formularios</a>
+            <a href="#multimedia">Multimedia</a>
+            <a href="#conclusion">Conclusión</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-texto">
+                <span class="badge">Tema de la práctica</span>
+                <h2>Aprendiendo HTML5</h2>
+                <p>Esta página está dedicada a explicar qué es HTML5, su estructura, sus etiquetas y su importancia en el desarrollo web.</p>
+                <a href="#que-es" class="btn">Comenzar</a>
+            </div>
+            <div class="hero-imagen">
+                <img src="html5.webp" alt="Hero HTML5">
+            </div>
+        </section>
+
+        <section id="que-es" class="seccion">
+            <article class="card">
+                <h2>¿Qué es HTML5?</h2>
+                <img src="html5.webp" alt="Logo HTML5">
+                <p>
+                    HTML5 es la quinta revisión importante del lenguaje básico de la World Wide Web, HTML. Define una serie de nuevas características, como elementos multimedia y etiquetas semánticas, que permiten crear sitios web más dinámicos y accesibles.
+                </p>
+            </article>
+        </section>
+
+        <section id="estructura" class="seccion">
+            <article class="card">
+                <h2>Estructura básica de HTML5</h2>
+                <img src="estructura.webp" alt="Estructura HTML5">
+                <div class="codigo">
+                    &lt;!DOCTYPE html&gt;<br>
+                    &lt;html&gt;<br>
+                    &lt;head&gt;<br>
+                    &lt;title&gt;Mi página&lt;/title&gt;<br>
+                    &lt;/head&gt;<br>
+                    &lt;body&gt;<br>
+                    &lt;/body&gt;<br>
+                    &lt;/html&gt;
+                </div>
+                <p>
+                    El doctype informa al navegador que el documento es HTML5. La etiqueta html es la raíz, head contiene metadatos y body el contenido visible.
+                </p>
+            </article>
+        </section>
+
+        <section id="etiquetas" class="seccion">
+            <article class="card">
+                <h2>Etiquetas principales</h2>
+                <div class="grid">
+                    <div class="mini-card">
+                        <h3>h1-h6</h3>
+                        <p>Definen los títulos del contenido, siendo h1 el más importante.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>p</h3>
+                        <p>Se utiliza para definir párrafos de texto.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>img</h3>
+                        <p>Permite insertar imágenes en la página.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>a</h3>
+                        <p>Define hipervínculos para navegar entre páginas.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="conclusion" class="seccion">
+            <article class="card">
+                <h2>Conclusión</h2>
+                <p>
+                    HTML5 ha revolucionado la web al estandarizar herramientas que antes requerían plugins externos.
+                </p>
+                <p><strong>Alumno:</strong> RODIGO FRANSISCO REMIGIO APOLINAR</p>
+                <p><strong>Materia:</strong> Desarrollo de Aplicaciones Móviles</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Práctica HTML5 Submódulo 2</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
